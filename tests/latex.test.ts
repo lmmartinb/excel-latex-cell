@@ -3,6 +3,7 @@ import {
   appendFormula,
   DELIMITERS,
   formulasOf,
+  hasBalancedBraces,
   isDelimiterId,
   parseCell,
   removeFormula,
@@ -128,6 +129,16 @@ describe('removeFormula', () => {
 
   it('throws when the formula does not exist', () => {
     expect(() => removeFormula('$a$', 1)).toThrow(RangeError)
+  })
+})
+
+describe('hasBalancedBraces', () => {
+  it.each(['\\frac{1}{2}', 'x^{2}', 'a \\{ b', 'plain'])('accepts %s', latex => {
+    expect(hasBalancedBraces(latex)).toBe(true)
+  })
+
+  it.each(['\\sqrt{2', 'x^{2}}', '}{', '\\frac{1}{2'])('rejects %s', latex => {
+    expect(hasBalancedBraces(latex)).toBe(false)
   })
 })
 

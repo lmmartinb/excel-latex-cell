@@ -7,6 +7,7 @@ import {
   appendFormula,
   DEFAULT_DELIMITER,
   DELIMITERS,
+  hasBalancedBraces,
   isDelimiterId,
   parseCell,
   removeFormula,
@@ -69,7 +70,8 @@ const ui = {
   status: () => byId<HTMLParagraphElement>('status')
 }
 
-const isValidLatex = (latex: string): boolean => latex.trim() !== '' && validateLatex(latex).length === 0
+const isValidLatex = (latex: string): boolean =>
+  latex.trim() !== '' && hasBalancedBraces(latex) && validateLatex(latex).length === 0
 
 const splitAddress = (address: string): { sheet: string; local: string } => {
   const separator = address.lastIndexOf('!')
@@ -265,6 +267,7 @@ const readSelection = async (): Promise<void> => {
       state.cell = { sheet, address: range.address, text: value === null || value === undefined ? '' : String(value) }
       if (changedCell) {
         state.editingIndex = null
+        setStatus('')
       }
       render()
     })

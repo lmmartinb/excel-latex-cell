@@ -118,4 +118,15 @@ export const removeFormula = (text: string, index: number, delimiter: Delimiter 
   return `${text.slice(0, target.start)}${text.slice(target.end)}`.replace(/ {2,}/g, ' ').trim()
 }
 
-export const toCellValue = (text: string): string => (/^[=+\-@]/.test(text) ? `'${text}` : text)
+export const hasBalancedBraces = (latex: string): boolean => {
+  let depth = 0
+  for (let i = 0; i < latex.length; i++) {
+    const char = latex[i]
+    if ((char !== '{' && char !== '}') || isEscaped(latex, i)) continue
+    depth += char === '{' ? 1 : -1
+    if (depth < 0) return false
+  }
+  return depth === 0
+}
+
+export const toCellValue =(text: string): string => (/^[=+\-@]/.test(text) ? `'${text}` : text)
