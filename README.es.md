@@ -22,7 +22,7 @@ Necesitas Excel con suscripción a Microsoft 365 (Windows, Mac o Excel en la web
 
 ### Un usuario (carga manual)
 
-1. Descarga [`manifest.xml`](https://lmmartinb.github.io/excel-latex-cell/manifest.xml).
+1. Descarga [`manifest.xml`](https://latex-cell.lmmartinb.dev/manifest.xml).
 2. Excel en la web: **Inicio › Complementos › Más complementos › Mis complementos › Cargar mi complemento**, y elige el fichero.
    Excel para Windows o Mac: sigue [Transferir localmente complementos de Office](https://learn.microsoft.com/office/dev/add-ins/testing/test-debug-office-add-ins#sideload-an-office-add-in-for-testing).
 3. Ábrelo desde **Inicio › Fórmulas LaTeX**.

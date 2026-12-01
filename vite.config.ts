@@ -11,7 +11,7 @@ const devCertificate = async () => {
 }
 
 export default defineConfig(async ({ command }) => ({
-  base: command === 'build' ? '/excel-latex-cell/' : '/',
+  base: '/',
   build: {
     outDir: 'dist',
     chunkSizeWarningLimit: 1000,

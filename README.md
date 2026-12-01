@@ -22,7 +22,7 @@ You need Excel with a Microsoft 365 subscription (Windows, Mac or Excel on the w
 
 ### One user (sideload)
 
-1. Download [`manifest.xml`](https://lmmartinb.github.io/excel-latex-cell/manifest.xml).
+1. Download [`manifest.xml`](https://latex-cell.lmmartinb.dev/manifest.xml).
 2. Excel on the web: **Home › Add-ins › More add-ins › My add-ins › Upload my add-in**, and select the file.
    Excel for Windows or Mac: follow [Sideload Office Add-ins](https://learn.microsoft.com/office/dev/add-ins/testing/test-debug-office-add-ins#sideload-an-office-add-in-for-testing).
 3. Open it from **Home › LaTeX formulas**.

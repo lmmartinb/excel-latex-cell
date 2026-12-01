@@ -13,8 +13,8 @@
   <Description DefaultValue="Write LaTeX formulas inside Excel cells with a visual editor and a live preview.">
     <Override Locale="es-ES" Value="Escribe fórmulas LaTeX dentro de las celdas de Excel con un editor visual y vista previa."/>
   </Description>
-  <IconUrl DefaultValue="https://lmmartinb.github.io/excel-latex-cell/assets/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://lmmartinb.github.io/excel-latex-cell/assets/icon-64.png"/>
+  <IconUrl DefaultValue="https://latex-cell.lmmartinb.dev/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://latex-cell.lmmartinb.dev/assets/icon-64.png"/>
   <SupportUrl DefaultValue="https://github.com/lmmartinb/excel-latex-cell/issues"/>
   <Hosts>
     <Host Name="Workbook"/>
@@ -25,7 +25,7 @@
     </Sets>
   </Requirements>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://lmmartinb.github.io/excel-latex-cell/taskpane.html"/>
+    <SourceLocation DefaultValue="https://latex-cell.lmmartinb.dev/taskpane.html"/>
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
   <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
@@ -70,13 +70,13 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="https://lmmartinb.github.io/excel-latex-cell/assets/icon-16.png"/>
-        <bt:Image id="Icon.32x32" DefaultValue="https://lmmartinb.github.io/excel-latex-cell/assets/icon-32.png"/>
-        <bt:Image id="Icon.80x80" DefaultValue="https://lmmartinb.github.io/excel-latex-cell/assets/icon-80.png"/>
+        <bt:Image id="Icon.16x16" DefaultValue="https://latex-cell.lmmartinb.dev/assets/icon-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://latex-cell.lmmartinb.dev/assets/icon-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://latex-cell.lmmartinb.dev/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
         <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://github.com/lmmartinb/excel-latex-cell#readme"/>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://lmmartinb.github.io/excel-latex-cell/taskpane.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://latex-cell.lmmartinb.dev/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="LaTeX Cell is ready">

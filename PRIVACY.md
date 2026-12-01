@@ -17,7 +17,7 @@ LaTeX Cell is an Excel add-in published by Luis Miguel Martín Bardanca under th
 
 ## Third parties
 
-- The add-in files are served from GitHub Pages (`lmmartinb.github.io`). GitHub may keep standard access logs; see the [GitHub privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- The add-in files are served from GitHub Pages (`latex-cell.lmmartinb.dev`). GitHub may keep standard access logs; see the [GitHub privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 - Office loads the Office JavaScript library from Microsoft (`appsforoffice.microsoft.com`), as in every Office add-in.
 
 ## Contact
