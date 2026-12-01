@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excel LaTeX Cell</title>
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+    <script type="module" src="/src/taskpane.ts"></script>
+  </head>
+  <body>
+    <main class="pane">
+      <header class="pane__header">
+        <h1 id="title" class="pane__title">LaTeX</h1>
+        <p class="pane__cell"><span id="cell-label">Cell</span> <strong id="cell-address">—</strong></p>
+      </header>
+
+      <section class="card" aria-labelledby="preview-label">
+        <h2 id="preview-label" class="card__title">Preview</h2>
+        <div id="preview" class="preview" aria-live="polite"></div>
+      </section>
+
+      <section class="card" aria-labelledby="formulas-label">
+        <h2 id="formulas-label" class="card__title">Formulas</h2>
+        <ul id="formulas" class="formulas"></ul>
+      </section>
+
+      <section class="card" aria-labelledby="editor-label">
+        <h2 id="editor-label" class="card__title">Editor</h2>
+        <p id="editing-label" class="editor__editing" hidden></p>
+        <math-field id="mathfield" class="editor__field" math-virtual-keyboard-policy="auto"></math-field>
+        <p id="editor-error" class="editor__error" role="alert"></p>
+        <div class="editor__actions">
+          <button id="submit" type="button" class="button button--primary" disabled>Insert</button>
+          <button id="cancel" type="button" class="button button--ghost" hidden>Cancel</button>
+        </div>
+      </section>
+
+      <section class="card card--settings">
+        <label id="delimiter-label" class="settings__label" for="delimiter">Delimiter</label>
+        <select id="delimiter" class="settings__select"></select>
+        <p id="delimiter-hint" class="settings__hint" hidden></p>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>

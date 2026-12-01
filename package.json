@@ -1,0 +1,32 @@
+{
+  "name": "excel-latex-cell",
+  "version": "0.1.0",
+  "description": "Excel add-in to write LaTeX formulas inside cells with a visual editor and live preview.",
+  "license": "MIT",
+  "author": "Luis Miguel Martín Bardanca",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lmmartinb/excel-latex-cell.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "validate": "office-addin-manifest validate manifest.xml",
+    "certs": "office-addin-dev-certs install"
+  },
+  "dependencies": {
+    "mathlive": "^0.111.4"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.618",
+    "office-addin-dev-certs": "^3.0.1",
+    "office-addin-manifest": "^3.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.0"
+  }
+}
