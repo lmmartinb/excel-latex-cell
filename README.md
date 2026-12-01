@@ -50,6 +50,10 @@ Sideload `manifest.dev.xml` to use the local server.
 
 The add-in is served from GitHub Pages by the `Test and deploy` workflow on every push to `main`.
 
+### Releasing a new version
+
+Excel caches the task pane. On every release, bump the same version in `package.json` and in both manifests: `<Version>X.Y.Z.0</Version>` and `taskpane.html?v=X.Y.Z`. A test fails if they do not match. Users who sideloaded the add-in upload the new `manifest.xml` again; a central deployment picks it up from the admin center.
+
 ## License
 
 [MIT](LICENSE) © Luis Miguel Martín Bardanca

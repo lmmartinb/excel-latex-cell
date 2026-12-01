@@ -23,7 +23,6 @@ export interface Messages {
   noneHint: string
   saved: string
   errorWrite: string
-  errorRead: string
   unsupported: string
 }
 
@@ -55,7 +54,6 @@ const es: Messages = {
   noneHint: 'Sin delimitador, la fórmula sustituye todo el contenido de la celda.',
   saved: 'Celda actualizada.',
   errorWrite: 'No se ha podido escribir en la celda.',
-  errorRead: 'No se ha podido leer la celda.',
   unsupported: 'Esta versión de Excel no admite el complemento.'
 }
 
@@ -87,7 +85,6 @@ const en: Messages = {
   noneHint: 'Without a delimiter, the formula replaces the whole cell content.',
   saved: 'Cell updated.',
   errorWrite: 'The cell could not be written.',
-  errorRead: 'The cell could not be read.',
   unsupported: 'This version of Excel does not support the add-in.'
 }
 

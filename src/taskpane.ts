@@ -272,7 +272,7 @@ const readSelection = async (): Promise<void> => {
       render()
     })
   } catch {
-    setStatus(state.messages.errorRead, 'error')
+    return
   }
 }
 
@@ -339,8 +339,14 @@ const onSelectionChanged = async (): Promise<void> => {
   selectionTimer = window.setTimeout(() => void readSelection(), 150)
 }
 
+const applyOfficeTheme = (): void => {
+  const theme = Office.context.officeTheme as (Office.OfficeTheme & { isDarkTheme?: boolean }) | undefined
+  document.documentElement.dataset.theme = theme?.isDarkTheme ? 'dark' : 'light'
+}
+
 Office.onReady(async info => {
   state.messages = messagesFor(Office.context.displayLanguage)
+  applyOfficeTheme()
   if (info.host !== Office.HostType.Excel || !Office.context.requirements.isSetSupported('ExcelApi', '1.2')) {
     document.body.textContent = state.messages.unsupported
     return

@@ -1,6 +1,6 @@
 {
   "name": "excel-latex-cell",
-  "version": "0.1.0",
+  "version": "1.0.1",
   "description": "Excel add-in to write LaTeX formulas inside cells with a visual editor and live preview.",
   "license": "MIT",
   "author": "Luis Miguel Martín Bardanca",
